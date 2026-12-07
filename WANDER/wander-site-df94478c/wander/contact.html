@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — WANDER</title>
+  <meta name="description" content="Plan a WANDER trip: tell us the month and the mood, and a person replies within one working day." />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<header class="nav" data-nav>
+    <a href="index.html" class="logo">WANDER<span>.</span></a>
+
+    <nav class="nav-links" id="nav-links" aria-label="Main">
+      <a href="index.html#destinations">Destinations</a>
+      <a href="packages.html">Packages</a>
+      <a href="journal.html">Journal</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+
+    <div class="nav-right">
+      <button class="icon-btn" type="button" aria-label="Save to wishlist" aria-pressed="false" data-wishlist>♥</button>
+      <a href="contact.html" class="btn btn-solid">Plan a trip</a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links" data-nav-toggle>
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="page-hero page-hero-short">
+    <img class="page-hero-img" src="assets/images/trip-balcony-sea-view.jpg" alt="A balcony looking out to sea in the early morning" />
+    <div class="page-hero-inner">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Contact</span>
+      </nav>
+      <p class="eyebrow" data-hero-item>Talk to a person</p>
+      <h1 data-hero-item>Plan a trip</h1>
+      <p class="page-hero-text" data-hero-item>Tell us the month, the budget and how far you are willing to fly. A person answers, usually within one working day.</p>
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="contact-grid">
+      <div class="contact-form-wrap">
+        <h2 class="detail-h2">Send us a note</h2>
+        <form class="contact-form" data-contact-form novalidate>
+          <div class="field">
+            <label for="cf-name">Your name</label>
+            <input id="cf-name" name="name" type="text" autocomplete="name" placeholder="Fatima Saleh" required />
+          </div>
+          <div class="field">
+            <label for="cf-email">Email</label>
+            <input id="cf-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+          </div>
+          <div class="field">
+            <label for="cf-trip">Which trip</label>
+            <select id="cf-trip" name="trip">
+            <option value="Not sure yet">Not sure yet</option>
+            <option value="Island Time">Island Time</option>
+            <option value="Aegean Blue">Aegean Blue</option>
+            <option value="Alpine Silence">Alpine Silence</option>
+            <option value="Kyoto Slow">Kyoto Slow</option>
+            <option value="Desert & Sky">Desert & Sky</option>
+            <option value="Bali Deep Green">Bali Deep Green</option>
+            <option value="Santorini">Santorini</option>
+            <option value="Bali">Bali</option>
+            <option value="Swiss Alps">Swiss Alps</option>
+            <option value="Maldives">Maldives</option>
+            <option value="Dubai">Dubai</option>
+            <option value="Kyoto">Kyoto</option>
+            </select>
+          </div>
+          <div class="field field-row">
+            <div>
+              <label for="cf-month">Month</label>
+              <input id="cf-month" name="month" type="text" placeholder="April 2027" />
+            </div>
+            <div>
+              <label for="cf-people">Travellers</label>
+              <input id="cf-people" name="people" type="number" min="1" max="12" value="2" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="cf-message">Anything else</label>
+            <textarea id="cf-message" name="message" rows="4" placeholder="Two of us, no early starts, one of us does not eat fish."></textarea>
+          </div>
+          <button class="btn btn-solid" type="submit">Send message</button>
+          <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+          <p class="form-note">This page is a design demo. The form does not send or store anything.</p>
+        </form>
+      </div>
+
+      <aside class="contact-aside">
+        <div class="aside-card">
+          <p class="eyebrow">Email</p>
+          <p class="contact-line"><a href="mailto:hello@wander.travel">hello@wander.travel</a></p>
+          <p class="eyebrow">Phone</p>
+          <p class="contact-line">+20 40 000 0000</p>
+          <p class="eyebrow">Office</p>
+          <p class="contact-line">12 El Geish Street, Tanta, Egypt</p>
+          <p class="eyebrow">Hours</p>
+          <p class="contact-line">Sun–Thu, 10:00–18:00 (EET)</p>
+        </div>
+
+        <div class="aside-card">
+          <p class="eyebrow">Good to know</p>
+          <ul class="ticks ticks-small">
+            <li>No deposit until you have seen the full itinerary.</li>
+            <li>Groups are 8–12 people, never more.</li>
+            <li>Every trip has at least one free morning.</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+<footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">WANDER<span>.</span></a>
+        <p>Small groups, private guides, and enough time to stop taking photographs and start looking.</p>
+        <p class="footer-line"><a href="mailto:hello@wander.travel">hello@wander.travel</a></p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="index.html#destinations">Destinations</a>
+        <a href="index.html#adventures">Adventures</a>
+        <a href="packages.html">Packages</a>
+        <a href="journal.html">Journal</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About us</a>
+        <a href="contact.html">Contact</a>
+        <a href="journal.html">Field notes</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Six places</h4>
+        <a href="destinations/santorini.html">Santorini</a>
+        <a href="destinations/bali.html">Bali</a>
+        <a href="destinations/kyoto.html">Kyoto</a>
+        <a href="destinations/maldives.html">Maldives</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 WANDER · A design demo, not a live booking service.</span>
+      <span>Photographs from Pexels under the Pexels License · full credits in CREDITS.md</span>
+    </div>
+  </footer>
+
+</body>
+</html>

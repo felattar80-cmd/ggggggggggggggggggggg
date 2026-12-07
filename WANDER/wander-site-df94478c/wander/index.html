@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WANDER — The World Is Waiting</title>
+  <meta name="description" content="Small-group travel to twelve places we know properly. Santorini, Bali, the Swiss Alps, the Maldives, Dubai and Kyoto." />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/vendor/three.min.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<header class="nav" data-nav>
+    <a href="index.html" class="logo">WANDER<span>.</span></a>
+
+    <nav class="nav-links" id="nav-links" aria-label="Main">
+      <a href="index.html#destinations">Destinations</a>
+      <a href="packages.html">Packages</a>
+      <a href="journal.html">Journal</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-right">
+      <button class="icon-btn" type="button" aria-label="Save to wishlist" aria-pressed="false" data-wishlist>♥</button>
+      <a href="contact.html" class="btn btn-solid">Plan a trip</a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links" data-nav-toggle>
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-island" data-island>
+      <canvas id="island-canvas" aria-hidden="true"></canvas>
+    </div>
+
+    <div class="hero-inner">
+      <p class="eyebrow" data-hero-item>Immersive travel · Est. 2026</p>
+      <h1 class="hero-title" data-hero-item>The World<br />Is <em>Waiting</em></h1>
+      <p class="hero-text" data-hero-item>Twelve places we know properly. Small groups, private guides, and enough time to stop taking photographs and start looking.</p>
+
+      <div class="hero-actions" data-hero-item>
+        <a href="#destinations" class="btn btn-solid">Explore destinations →</a>
+        <a href="packages.html" class="btn btn-ghost">View packages</a>
+      </div>
+    </div>
+
+    <div class="hero-stats">
+      <span>12 Destinations</span>
+      <span>6 Curated trips</span>
+      <span>4.9 Average rating</span>
+      <span class="scroll">Scroll</span>
+    </div>
+  </section>
+
+  <section class="destinations" id="destinations">
+    <div class="section-head">
+      <p class="eyebrow">Where to next</p>
+      <h2>Six places worth the flight</h2>
+    </div>
+
+    <div class="grid">
+      <a class="card" href="destinations/santorini.html">
+        <img src="assets/images/santorini.jpg" alt="White Cycladic houses and a blue domed church above the caldera in Santorini" loading="lazy" />
+        <div class="card-body">
+          <h3>Santorini</h3>
+          <p>Greece · 5 nights</p>
+        </div>
+      </a>
+      <a class="card" href="destinations/bali.html">
+        <img src="assets/images/bali.jpg" alt="A waterfall falling into a green pool surrounded by jungle in Bali" loading="lazy" />
+        <div class="card-body">
+          <h3>Bali</h3>
+          <p>Indonesia · 7 nights</p>
+        </div>
+      </a>
+      <a class="card" href="destinations/swiss-alps.html">
+        <img src="assets/images/swiss-alps.jpg" alt="A still alpine lake with mountains reflected in it in the Swiss Alps" loading="lazy" />
+        <div class="card-body">
+          <h3>Swiss Alps</h3>
+          <p>Switzerland · 6 nights</p>
+        </div>
+      </a>
+      <a class="card" href="destinations/maldives.html">
+        <img src="assets/images/maldives.jpg" alt="Aerial view of a Maldivian island ringed by pale turquoise water" loading="lazy" />
+        <div class="card-body">
+          <h3>Maldives</h3>
+          <p>Indian Ocean · 5 nights</p>
+        </div>
+      </a>
+      <a class="card" href="destinations/dubai.html">
+        <img src="assets/images/dubai.jpg" alt="The Dubai skyline at sunset seen across the water" loading="lazy" />
+        <div class="card-body">
+          <h3>Dubai</h3>
+          <p>UAE · 4 nights</p>
+        </div>
+      </a>
+      <a class="card" href="destinations/kyoto.html">
+        <img src="assets/images/kyoto.jpg" alt="The Yasaka pagoda in Kyoto rising above the old streets" loading="lazy" />
+        <div class="card-body">
+          <h3>Kyoto</h3>
+          <p>Japan · 6 nights</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section class="adventures" id="adventures">
+    <div class="section-head">
+      <p class="eyebrow">Choose your adventure</p>
+      <h2>Five ways to travel</h2>
+    </div>
+
+    <div class="adventure-grid">
+      <a class="adventure" href="packages.html">
+        <div class="adventure-media"><img src="assets/images/adventure-ocean.jpg" alt="Turquoise ocean water seen from above" loading="lazy" /></div>
+        <div class="adventure-body"><span>01</span><h3>Ocean Adventures</h3></div>
+      </a>
+
+      <a class="adventure" href="packages.html">
+        <div class="adventure-media"><img src="assets/images/adventure-mountain.jpg" alt="Hikers on an alpine ridge" loading="lazy" /></div>
+        <div class="adventure-body"><span>02</span><h3>Mountain Escapes</h3></div>
+      </a>
+
+      <a class="adventure" href="packages.html">
+        <div class="adventure-media"><img src="assets/images/adventure-desert.jpg" alt="Sand dunes at sunset" loading="lazy" /></div>
+        <div class="adventure-body"><span>03</span><h3>Desert Experiences</h3></div>
+      </a>
+
+      <a class="adventure" href="packages.html">
+        <div class="adventure-media"><img src="assets/images/adventure-sky.jpg" alt="Hot air balloons over Cappadocia at dawn" loading="lazy" /></div>
+        <div class="adventure-body"><span>04</span><h3>Sky Adventures</h3></div>
+      </a>
+
+      <a class="adventure" href="packages.html">
+        <div class="adventure-media"><img src="assets/images/adventure-cruise.jpg" alt="A cruise ship seen from above in deep water" loading="lazy" /></div>
+        <div class="adventure-body"><span>05</span><h3>Luxury Cruises</h3></div>
+      </a>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div>
+      <p class="eyebrow">Ready when you are</p>
+      <h2>Tell us the month. We will tell you where.</h2>
+    </div>
+    <a href="contact.html" class="btn btn-solid">Plan a trip →</a>
+  </section>
+
+<footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">WANDER<span>.</span></a>
+        <p>Small groups, private guides, and enough time to stop taking photographs and start looking.</p>
+        <p class="footer-line"><a href="mailto:hello@wander.travel">hello@wander.travel</a></p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="index.html#destinations">Destinations</a>
+        <a href="index.html#adventures">Adventures</a>
+        <a href="packages.html">Packages</a>
+        <a href="journal.html">Journal</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About us</a>
+        <a href="contact.html">Contact</a>
+        <a href="journal.html">Field notes</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Six places</h4>
+        <a href="destinations/santorini.html">Santorini</a>
+        <a href="destinations/bali.html">Bali</a>
+        <a href="destinations/kyoto.html">Kyoto</a>
+        <a href="destinations/maldives.html">Maldives</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 WANDER · A design demo, not a live booking service.</span>
+      <span>Photographs from Pexels under the Pexels License · full credits in CREDITS.md</span>
+    </div>
+  </footer>
+
+  <script src="js/island.js" defer></script>
+</body>
+</html>
